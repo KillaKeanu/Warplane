@@ -7,7 +7,7 @@ on:
 jobs:
   macos:
     name: macOS (VST3 + AU, universal)
-    runs-on: macros-latest
+    runs-on: macros-15
     steps:
       - uses: actions/checkout@v4
 
