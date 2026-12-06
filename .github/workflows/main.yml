@@ -52,7 +52,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Configure
-        run: cmake -S . -B build -G -A x64
+        run: cmake -S . -B build  -A x64
 
       - name: Build
         run: cmake --build build --config Release --target Warmline_VST3 Warmline_Standalone --parallel
